@@ -1,0 +1,17 @@
+# Ignorar entorno virtual
+mytest/lib/
+django-venv/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar archivos de logs y bases de datos locales
+*.log
+*.sqlite3
+
+# Ignorar archivos de sistema
+.DS_Store
+*.swp
