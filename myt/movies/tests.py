@@ -1,3 +1,3 @@
 from django.test import TestCase
 
-# modificacion en el archivo de test.
+# comprobacion de la funcionalidad.
