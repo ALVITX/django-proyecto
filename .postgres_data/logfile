@@ -1,0 +1,12 @@
+2026-03-15 05:37:34.425 UTC [3728] LOG:  starting PostgreSQL 15.17 on x86_64-pc-linux-gnu, compiled by clang version 21.1.8, 64-bit
+2026-03-15 05:37:34.425 UTC [3728] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-03-15 05:37:34.430 UTC [3728] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-03-15 05:37:34.438 UTC [3731] LOG:  database system was shut down at 2026-03-15 05:26:50 UTC
+2026-03-15 05:37:34.446 UTC [3728] LOG:  database system is ready to accept connections
+2026-03-15 05:38:16.500 UTC [3728] LOG:  received fast shutdown request
+2026-03-15 05:38:16.503 UTC [3728] LOG:  aborting any active transactions
+2026-03-15 05:38:16.507 UTC [3728] LOG:  background worker "logical replication launcher" (PID 3734) exited with exit code 1
+2026-03-15 05:38:16.508 UTC [3729] LOG:  shutting down
+2026-03-15 05:38:16.511 UTC [3729] LOG:  checkpoint starting: shutdown immediate
+2026-03-15 05:38:16.526 UTC [3729] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.002 s, total=0.018 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB
+2026-03-15 05:38:16.529 UTC [3728] LOG:  database system is shut down
